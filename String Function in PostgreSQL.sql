@@ -58,7 +58,7 @@ Select Length ('   Monitor   ') As trim_text
 Select Replace(product_name, 'phone', 'device') As updated_name
 From products
 
--- Get Catathe first 3 characters from Category
+-- Get The first 3 characters from Category
 Select Left (category, 3) As category_Capital From products
 
 Select Right (category, 3) As category_Capital From products
